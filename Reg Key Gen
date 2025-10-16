@@ -1,0 +1,5 @@
+public string GenerateKey()
+{
+    Random rnd = new Random();
+    return HDS- + rnd.Next(1000, 9999).ToString() + - + rnd.Next(1000, 9999).ToString();
+}
